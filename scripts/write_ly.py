@@ -163,7 +163,11 @@ def main():
     out.append("% Pitches are ABSOLUTE: c = C3, c' = middle C, c, = C2.  Editing one note never moves the others.")
     out.append("% Durations: 1 whole, 2 half, 4 quarter, 8 eighth, add . for dotted, ~ ties to the next note.")
     out.append("% One bar per line; the comment gives the bar number, the time in the recording and the tap number.")
-    out.append("% Voices are labelled by pitch (highest = Tenor 1); where singers cross, notes may be in the wrong part.")
+    if J.get("method") == "singers":
+        out.append("% Each part is one SINGER, told apart by his position in the stereo mix (scripts/stems.py), so a line")
+        out.append("% stays in its staff when parts cross. To hear one singer on his own: audio/stem_<n>_<part>.wav.")
+    else:
+        out.append("% Voices are labelled by pitch (highest = Tenor 1); where singers cross, notes may be in the wrong part.")
     out.append("")
     out.append("\\header {")
     out.append('  title = "God Rest Ye Merry Gentlemen"')
@@ -194,7 +198,7 @@ def main():
         music = voice_music(v, seqs[v], verse_marks)
         for i, line in enumerate(music):
             bar_no = i  # music[0] is the pickup
-            if bar_no % 20 == 0:
+            if bar_no % 20 == 0 and bar_no // 20 < n_verses:
                 out.append(f"  % ---------------- Verse {bar_no // 20 + 1} ----------------")
             out.append(line)
         out.append('  \\bar "|."')
@@ -224,7 +228,7 @@ def main():
     out.append("\\score {")
     out.append("  \\new ChoirStaff <<")
     for v, var in enumerate(VARS):
-        out.append(f'    \\new Staff \\with {{ instrumentName = "{NAMES[v]}" shortInstrumentName = "{SHORT[v]}" midiInstrument = "choir aahs" }}')
+        out.append(f'    \\new Staff \\with {{ instrumentName = "{NAMES[v]}" shortInstrumentName = "{SHORT[v]}" midiInstrument = "acoustic grand" }}')
         extra = "\\sections " if v == 0 else ""
         out.append(f'      {{ \\clef {CLEFS[v]} << {extra}\\new Voice = "{var}" \\{var} >> }}')
         if var == "lead":
