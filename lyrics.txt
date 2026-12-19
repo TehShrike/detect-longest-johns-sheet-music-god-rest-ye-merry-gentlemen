@@ -1,0 +1,48 @@
+# Lyrics, split into syllables the LilyPond way:  "--" joins syllables of one word.
+# Each [verse] block is followed by the chorus automatically (see [chorus]).
+# Source: The Longest Johns wiki (wiki has "Rejoicéd much in much in mind" - assumed a typo).
+
+[verse 1]
+God rest ye mer -- ry gen -- tle -- men
+Let noth -- ing you dis -- may
+Re -- mem -- ber Christ our Sav -- iour
+Was born on Christ -- mas Day
+To save us all from Sa -- tan's pow'r
+When we were gone a -- stray
+
+[verse 2]
+From God, our heav -- en -- ly Fa -- ther
+A bless -- ed an -- gel came
+And un -- to cer -- tain shep -- herds
+Brought tid -- ings of the same
+How that in Beth -- le -- hem was born
+The Son of God by name
+
+[verse 3]
+The shep -- herds at those tid -- ings
+Re -- joic -- èd much in mind
+And left their flocks a -- feed -- ing
+In tem -- pest, storm, and wind
+And went to Beth -- le -- hem straight -- way
+This bless -- ed babe to find
+
+[verse 4]
+And when to Beth -- le -- hem they came
+Where -- at this in -- fant lay
+They found him in a man -- ger
+Where ox -- en feed on hay
+His moth -- er, Ma -- ry, kneel -- ing
+Un -- to the Lord did pray
+
+[verse 5]
+Now to the Lord sing prais -- es
+All you with -- in this place
+And with true love and broth -- er -- hood
+Each oth -- er now em -- brace
+This hol -- y tide of Christ -- mas
+All oth -- er doth de -- face
+
+[chorus]
+Oh tid -- ings of com -- fort and joy,
+Com -- fort and joy,
+Oh tid -- ings of com -- fort and joy
